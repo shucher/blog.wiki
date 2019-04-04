@@ -143,7 +143,8 @@ webpack实现增量更新构建方案
 
 
 
-
+license统计工具
+vue,vuex,element-ui,axios,vue-axios,echarts,mockjs,popper.js,vue-i18
 
 
 
